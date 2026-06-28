@@ -3,17 +3,17 @@
 ## Contexte
 Face à une augmentation des dépenses de santé sans précédent, la question de la maîtrise des dépenses du régime obligatoire est au cœur des préoccupations publiques.
 La hausse conjoncturelle et structurelle de la demande de soins a révélé les faiblesses du système de prise en charge et menace sa pérennité. 
-Le manque d’informations, de règlementations et de suivies des dépenses de soins de ville comparativement aux dépenses hospitalières justifie un « focus » sur ces dépenses.
+Le manque d’informations, de règlementation et de suivies des dépenses de soins de ville comparativement aux dépenses hospitalières justifie un « focus » sur ces dépenses.
 Cette analyse vise à explorer les dépenses en soins de ville de l’Assurance Maladie entre 2015 et 2024.
 
 Objectif : 
-- quantifier les enjeux financiers des dépenses en soins de villes 
+- quantifier les enjeux financiers des dépenses en soins de ville
 - déterminer les principales causes de la hausse des dépenses 
-- identifier les principaux leviers de maitrise de coûts
+- identifier les principaux leviers de maitrise des coûts
 ---
 
 ### Périmètre
--	Soins de villes : honoraires des professionnels médicaux et paramédicaux, produits médicaux (médicaments et autres dispositifs médicaux), actes de biologies et indemnités journalières (IJ).  
+-	Soins de ville : honoraires des professionnels médicaux et paramédicaux, produits médicaux (médicaments et autres dispositifs médicaux), actes de biologies et indemnités journalières (IJ).  
 -	Population étudiée : Régime Général (près de 80% de la population française)
 -	La période couverte : de 2015 à 2024 (années disponibles complètes).
 
@@ -25,44 +25,46 @@ Objectif :
 
 ### Outils
 -	Excel : préparation et nettoyage des données
--	Power BI Desktop : construction du rapport BI
+-	Power BI Desktop : conception du tableau de bord interactif
 
 ### Compétences Power BI mises en œuvre
 - Création de bases de données multi-source
-- Fusion des donnée nationales annuelles
+- Fusion des données nationales annuelles
 -	Nettoyage et transformation des données.
--	Approximation des données manquante
+-	Approximation des données manquantes
 -	Modélisation des données entre dépenses, caractéristiques, informations ALD
 -	Création de mesures DAX pour quantifier et évaluer les principales évolutions
 -	Conception de visualisations interactives avec segmentations 
 ## Principaux résultats 
 
--	Hausse  importante des dépenses entre 2019 et 2021 due aux circonstances exceptionnelles de la crise du covid-19
--	Taux de variation moyen annuel de 5% sur l’ensemble de la période
-  
-	Explications conjoncturelles : 
--	Nette accélérations des dépenses des postes et forte sensibilité des « Indemnités journalières », « Soins infirmiers » et « Médicaments »  (sensibilité au contexte conjoncturel lié  aux dispositifs dérogatoires)
--	Maintien d’une dynamique de croissance post-covid et difficulté de maitrise des dépenses en soins de ville en 2022 
--	Le recul du nombre de médecins généralistes et un recours accru aux spécialistes qui entraine par effet volume une hausse des dépenses, quasi-linéaire depuis 2015
+-	Hausse importante des dépenses entre 2019 et 2021 due aux circonstances exceptionnelles de la crise de la Covid-19
+-	Taux de croissance annuel moyen : 5% sur l’ensemble de la période
 
-  
-	Explications structurelles : 
--	Le vieillissement de la population et la hausse des maladies chroniques allongeant la durée et le cout de la prise en charge
--	Une forte augmentation du nombre de bénéficiaires du régime des Affections de Longue Durée (ALD) qui constitue un levier majeur des dépenses.
--	La prise en charge médicamenteuse fixée à 100% pour les bénéficiaires ALD contribue à la hausse constante du postes « Médicaments »
+![tableau de bord power bi](images/suivi_des_depenses_soins_de_ville.png) 
+
+**Explications conjoncturelles** : 
+-	Nette accélération des dépenses des différents postes et forte sensibilité des « Indemnités journalières », « Soins infirmiers » et « Médicaments »  (sensibilité au contexte conjoncturel lié  aux dispositifs dérogatoires)
+-	Maintien d’une dynamique de croissance post-covid et difficulté de maitrise des dépenses en soins de ville en 2022 
+-	Le recul du nombre de médecins généralistes et un recours accru aux spécialistes qui entraîne par effet volume une hausse des dépenses (quasi linéaire depuis 2015)
+
+ ![tableau de bord power bi](images/explications_structurelles_depenses_soins_ville.png)  
+**Explications structurelles** : 
+-	Le vieillissement de la population et la hausse des maladies chroniques allongeant la durée et le coût de la prise en charge
+-	Une forte augmentation du nombre de bénéficiaires du régime des Affections de Longue Durée (ALD) qui constitue un déterminant majeur des dépenses.
+-	La prise en charge médicamenteuse fixée à 100% pour les bénéficiaires ALD contribue à la hausse constante du poste « Médicaments »
 -	La progression des maladies cardiovasculaires et du diabète s’inscrit comme des éléments explicatifs de la hausse des dépenses.
 -	Un phénomène récent identifié : Augmentation des cas de cancers aux âges précoces qui allongent la durée et le coût de la prise en charge.
 
 ### Apport décisionnel :
 Cette étude peut attirer l’attention des pouvoirs publics sur :  
-- la prise en compte de la volatilité des postes de dépenses identifiés dans les gestion des crise 
+- la prise en compte de la volatilité des principaux postes de dépenses identifiés dans les gestion des crises 
 - l’impact financier du changement de la structure de l’offre de soins sur les comptes de l’assurance maladie (baisse du nombre de médecins généralistes et recours aux spécialistes plus important)
-- le coût financier lié à la prise en charge des malades chroniques et encouragé des mesures de prévention
-- la nécessité d’instaurer périmètre de dépenses plus encadré à l’instar du secteur hospitalier visant à contenir les consultations médicales, soins paramédicaux.
+- le coût financier lié à la prise en charge des malades chroniques et encouragé les politiques de prévention
+- la nécessité d’instaurer un périmètre de dépenses plus encadré à l’instar du secteur hospitalier visant à contenir les consultations médicales, soins paramédicaux.
 
 ### Limites de l’analyse
 -	Rupture de tendance dans les dépenses totales entre 2023 et 2024 (sous-estimation des données enregistrées en 2023)
 -	Certains postes de dépenses par pathologies ne sont disponibles que jusqu’en 2023 (données Assurance Maladie)
--	En l’absence de données sur l’ONDAM relatif aux soins de ville pour le Régime Général, celui-ci a été calculé par approximation.
+-	En l’absence de données sur l’ONDAM relatif aux soins de ville pour le Régime Général, celui-ci a été éstimé par approximation.
 -	Une extension future pourrait inclure une comparaison avec les dépenses hospitalières
 
