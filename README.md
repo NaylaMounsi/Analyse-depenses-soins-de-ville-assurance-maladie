@@ -40,7 +40,7 @@ Objectif :
 
 ![tableau de bord power bi](images/suivi_des_depenses_soins_de_ville.png) 
 
--	Hausse importante des dépenses entre 2019 et 2021 due aux circonstances exceptionnelles de la crise de la Covid-19
+-	Hausse importante des dépenses entre 2019 et 2021 due aux circonstances exceptionnelles de la crise de la Covid-19 (+11%)
 -	Taux de croissance annuel moyen : 5% sur l’ensemble de la période
 
 ### Explications conjoncturelles
