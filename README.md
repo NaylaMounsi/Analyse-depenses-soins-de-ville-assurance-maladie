@@ -60,10 +60,10 @@ Objectif :
 
 ### Apport décisionnel :
 Cette étude peut attirer l’attention des pouvoirs publics sur :  
-- la prise en compte de la volatilité des principaux postes de dépenses identifiés dans les gestion des crises 
-- l’impact financier du changement de la structure de l’offre de soins sur les comptes de l’assurance maladie (baisse du nombre de médecins généralistes et recours aux spécialistes plus important)
-- le coût financier lié à la prise en charge des malades chroniques et encouragé les politiques de prévention
-- la nécessité d’instaurer un périmètre de dépenses plus encadré à l’instar du secteur hospitalier visant à contenir les consultations médicales, soins paramédicaux.
+- la nécéssité d'inétégrer la volatilité des principaux postes de dépenses identifiés dans les gestion des crises 
+- l’impact financier du changement de la structure de l’offre de soins (baisse du nombre de médecins généralistes et recours accru aux spécialistes) sur la dynamique de l’Assurance Maladie 
+- le poids croissant des maladies chroniques et des bénéficiaires du régime des ALD soulignant l'interêt de renforcer les politiques de prévention
+- l'interêt d'un suivi plus fin d'un pilotage renforcé des dépenses en soins de ville (à l’instar du secteur hospitalier) visant à contenir leur évolution
 
 ### Limites de l’analyse
 -	Rupture de tendance dans les dépenses totales entre 2023 et 2024 (sous-estimation des données enregistrées en 2023)
