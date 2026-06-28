@@ -37,18 +37,21 @@ Objectif :
 -	Conception de visualisations interactives avec segmentations 
 ## Principaux résultats 
 
--	Hausse importante des dépenses entre 2019 et 2021 due aux circonstances exceptionnelles de la crise de la Covid-19
--	Taux de croissance annuel moyen : 5% sur l’ensemble de la période
 
 ![tableau de bord power bi](images/suivi_des_depenses_soins_de_ville.png) 
 
-**Explications conjoncturelles** : 
+-	Hausse importante des dépenses entre 2019 et 2021 due aux circonstances exceptionnelles de la crise de la Covid-19
+-	Taux de croissance annuel moyen : 5% sur l’ensemble de la période
+
+### Explications conjoncturelles
 -	Nette accélération des dépenses des différents postes et forte sensibilité des « Indemnités journalières », « Soins infirmiers » et « Médicaments »  (sensibilité au contexte conjoncturel lié  aux dispositifs dérogatoires)
 -	Maintien d’une dynamique de croissance post-covid et difficulté de maitrise des dépenses en soins de ville en 2022 
 -	Le recul du nombre de médecins généralistes et un recours accru aux spécialistes qui entraîne par effet volume une hausse des dépenses (quasi linéaire depuis 2015)
 
+### Explications structurelles
+
  ![tableau de bord power bi](images/explications_structurelles_depenses_soins_ville.png)  
-**Explications structurelles** : 
+
 -	Le vieillissement de la population et la hausse des maladies chroniques allongeant la durée et le coût de la prise en charge
 -	Une forte augmentation du nombre de bénéficiaires du régime des Affections de Longue Durée (ALD) qui constitue un déterminant majeur des dépenses.
 -	La prise en charge médicamenteuse fixée à 100% pour les bénéficiaires ALD contribue à la hausse constante du poste « Médicaments »
