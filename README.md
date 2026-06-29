@@ -68,6 +68,6 @@ Cette étude peut attirer l’attention des pouvoirs publics sur :
 ### Limites de l’analyse
 -	Rupture de tendance dans les dépenses totales entre 2023 et 2024 (sous-estimation des données enregistrées en 2023)
 -	Certains postes de dépenses par pathologies ne sont disponibles que jusqu’en 2023 (données Assurance Maladie)
--	En l’absence de données sur l’ONDAM relatif aux soins de ville pour le Régime Général, celui-ci a été éstimé par approximation.
+-	En l’absence de données sur l’ONDAM relatif aux soins de ville pour le régime général, celui-ci a été éstimé par approximation.
 -	Une extension future pourrait inclure une comparaison avec les dépenses hospitalières
 
