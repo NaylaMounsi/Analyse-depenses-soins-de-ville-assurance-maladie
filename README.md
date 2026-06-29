@@ -63,7 +63,7 @@ Cette étude peut attirer l’attention des pouvoirs publics sur :
 - la nécéssité d'inétégrer la volatilité des principaux postes de dépenses identifiés dans les gestion des crises 
 - l’impact financier du changement de la structure de l’offre de soins (baisse du nombre de médecins généralistes et recours accru aux spécialistes) sur la dynamique de l’Assurance Maladie 
 - le poids croissant des maladies chroniques et des bénéficiaires du régime des ALD soulignant l'interêt de renforcer les politiques de prévention
-- l'interêt d'un suivi plus fin d'un pilotage renforcé des dépenses en soins de ville (à l’instar du secteur hospitalier) visant à contenir leur évolution
+- l'interêt d'un suivi plus fin et d'un pilotage renforcé des dépenses en soins de ville (à l’instar du secteur hospitalier) visant à contenir leur évolution
 
 ### Limites de l’analyse
 -	Rupture de tendance dans les dépenses totales entre 2023 et 2024 (sous-estimation des données enregistrées en 2023)
