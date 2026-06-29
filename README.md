@@ -28,7 +28,7 @@ Objectif :
 -	Power BI Desktop : conception du tableau de bord interactif
 
 ### Compétences Power BI mises en œuvre
-- Création de bases de données multi-source
+- Création de bases de données multi-sources
 - Fusion des données nationales annuelles
 -	Nettoyage et transformation des données.
 -	Approximation des données manquantes
@@ -41,12 +41,12 @@ Objectif :
 ![tableau de bord power bi](images/suivi_des_depenses_soins_de_ville.png) 
 
 -	Hausse importante des dépenses entre 2019 et 2021 due aux circonstances exceptionnelles de la crise de la Covid-19 (+11%)
--	Taux de croissance annuel moyen : 5% sur l’ensemble de la période
+-	Taux de croissance annuel moyen : 4.91% sur l’ensemble de la période
 
 ### Explications conjoncturelles
 -	Nette accélération des dépenses des différents postes et forte sensibilité des « Indemnités journalières », « Soins infirmiers » et « Médicaments »  (sensibilité au contexte conjoncturel lié  aux dispositifs dérogatoires)
 -	Maintien d’une dynamique de croissance post-covid et difficulté de maitrise des dépenses en soins de ville en 2022 
--	Le recul du nombre de médecins généralistes et un recours accru aux spécialistes qui entraîne par effet volume une hausse des dépenses (quasi linéaire depuis 2015)
+-	Le recul du nombre de médecins généralistes et un recours accru aux spécialistes qui peut entraîner par effet "volume" une hausse des dépenses (quasi linéaire depuis 2015)
 
 ### Explications structurelles
 
