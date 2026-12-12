@@ -71,3 +71,5 @@ Cette étude peut attirer l’attention des pouvoirs publics sur :
 -	En l’absence de données sur l’ONDAM relatif aux soins de ville pour le régime général, celui-ci a été estimé par approximation.
 -	Une extension future pourrait inclure une comparaison avec les dépenses hospitalières
 
+## Synthèse écrite
+**[Lire ou télécharger la synthèse complète (PDF)](./Synthèse_d'analyse_des_dépenses_en_soins_de_ville.pdf)**
